@@ -34,20 +34,19 @@ PlayStation 일본판 『サウザンドアームズ』(Thousand Arms)용 비공
 | `ThousandArms_KR_v0.6.0_Disc2.xdelta` | 1,332,077 바이트 | `4d61984a19ebabd8c30da9b74edf5c3d306134784abca797c3668d2ef729ada0` |
 | `ThousandArms_KR_Disc1.cue` | 87 바이트 | 결과 디스크 1용 cue 파일 |
 | `ThousandArms_KR_Disc2.cue` | 211 바이트 | 결과 디스크 2용 cue 파일 (엔딩 음악 트랙 포함) |
-| `ThousandArms_KR.m3u` | 54 바이트 | 디스크 교체 목록 |
 
 [Releases](../../releases)에서 받을 수 있습니다.
 
 ## 적용 방법
 
 ### xdelta UI / Delta Patcher (Windows)
-1. xdelta 두 개와 `.cue` 두 개, `.m3u`를 받습니다.
+1. xdelta 두 개와 `.cue` 두 개를 받습니다.
 2. xdelta UI 또는 Delta Patcher에서 **Patch**에 xdelta 파일, **Source**에 원본 `.bin` 파일을 지정합니다.
    - `ThousandArms_KR_v0.6.0_Disc1.xdelta` → `Thousand Arms (Japan) (Disc 1).bin`
    - `ThousandArms_KR_v0.6.0_Disc2.xdelta` → `Thousand Arms (Japan) (Disc 2) (Track 1).bin`
 3. 결과 파일 이름을 `ThousandArms_KR_Disc1.bin`, `ThousandArms_KR_Disc2.bin`으로 정하고 적용합니다.
-4. 결과 `.bin` 두 개와 받은 `.cue`·`.m3u`를 같은 폴더에 둡니다. 원본 `Thousand Arms (Japan) (Disc 2) (Track 2).bin`도 이 폴더에 복사합니다.
-5. 에뮬레이터에서 `ThousandArms_KR.m3u`를 엽니다. 디스크를 바꿀 때 목록에서 2번 디스크를 고르면 됩니다.
+4. 결과 `.bin` 두 개와 받은 `.cue` 두 개를 같은 폴더에 둡니다. 원본 `Thousand Arms (Japan) (Disc 2) (Track 2).bin`도 이 폴더에 복사합니다.
+5. 에뮬레이터에서 `ThousandArms_KR_Disc1.cue`를 엽니다. 디스크를 바꾸라는 화면이 나오면 에뮬레이터의 디스크 바꾸기 메뉴에서 `ThousandArms_KR_Disc2.cue`를 고릅니다.
 
 ### xdelta3 명령줄
 ```
